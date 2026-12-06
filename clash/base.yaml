@@ -34,6 +34,7 @@ dns:
     - "+.tailscale.io"
     - "+.tailscale.net"
     - "+.ts.net"
+    - "derp.iamwsll.cn"
 
   # respect-rules requires proxy-server-nameserver.
   # prefer-h3 stays disabled, as recommended by the Mihomo docs when
@@ -67,6 +68,9 @@ dns:
 tun:
   enable: true
   stack: mixed
+  # Register TUN as a temporary catch-all system DNS resolver on macOS so
+  # Tailscale's Split DNS (*.ts.net -> 100.100.100.100) coexists with FakeIP.
+  dns-mode: native
   dns-hijack:
     - any:53
     - tcp://any:53
