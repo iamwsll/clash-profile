@@ -1,0 +1,16 @@
+# 南京大学候选公网 IPv4 网段，非官方完整表；核对日期 2026-12-09
+# 仅包含候选公网 IPv4 CIDR，不含校内私网段与 IPv6。
+# 来源：
+# - https://www.yaoge123.com/blog/archives/3376 (2026-07-05 更新)
+# - https://github.com/tangruize/NJU-EasyConnect-Script#脚本工作原理
+
+IP-CIDR,58.192.32.0/20,no-resolve
+IP-CIDR,58.192.48.0/21,no-resolve
+IP-CIDR,58.193.224.0/19,no-resolve
+IP-CIDR,114.212.0.0/16,no-resolve
+IP-CIDR,180.209.0.0/20,no-resolve
+IP-CIDR,202.119.32.0/19,no-resolve
+IP-CIDR,202.127.247.0/24,no-resolve
+IP-CIDR,210.28.128.0/20,no-resolve
+IP-CIDR,210.29.240.0/20,no-resolve
+IP-CIDR,219.219.112.0/20,no-resolve
