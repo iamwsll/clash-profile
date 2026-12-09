@@ -1,9 +1,13 @@
-# 南京大学候选公网 IPv4 网段，非官方完整表；核对日期 2026-12-09
-# 仅包含候选公网 IPv4 CIDR，不含校内私网段与 IPv6。
-# 来源：
+# 南京大学域名后缀与候选公网 IPv4 网段，非官方完整表；核对日期 2026-12-09
+# 包含 nju.edu.cn 域名后缀及候选公网 IPv4 CIDR，不含校内私网段与 IPv6。
+# IPv4 网段来源：
 # - https://www.yaoge123.com/blog/archives/3376 (2026-07-05 更新)
 # - https://github.com/tangruize/NJU-EasyConnect-Script#脚本工作原理
 
+# 域名
+DOMAIN-SUFFIX,nju.edu.cn
+
+# 公网 IPv4 网段
 IP-CIDR,58.192.32.0/20,no-resolve
 IP-CIDR,58.192.48.0/21,no-resolve
 IP-CIDR,58.193.224.0/19,no-resolve
