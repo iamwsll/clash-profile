@@ -30,6 +30,8 @@ dns:
     - localhost.ptlogin2.qq.com
     - "*.msftncsi.com"
     - www.msftconnecttest.com
+    - "captive.apple.com"
+    - "+.nju.edu.cn"
     - "+.tailscale.com"
     - "+.tailscale.io"
     - "+.tailscale.net"
@@ -56,8 +58,20 @@ dns:
     - https://doh.360.cn/dns-query
 
   # Tailscale MagicDNS should bypass public resolvers and return real tailnet IPs.
+  # NJU campus domains prefer NJU recursive DNS (reachable before portal login
+  # and returning campus-internal IPs such as p.nju.edu.cn -> 219.219.122.131),
+  # with domestic DoH fallback when off-campus.
   nameserver-policy:
     "+.ts.net": 100.100.100.100
+    "+.nju.edu.cn":
+      - 210.28.129.251#DIRECT
+      - 210.28.129.252#DIRECT
+      - https://doh.pub/dns-query#DIRECT
+    "captive.apple.com":
+      - 210.28.129.251#DIRECT
+      - 210.28.129.252#DIRECT
+      - system
+      - https://doh.pub/dns-query#DIRECT
 
   # Domestic encrypted DNS only. No foreign fallback resolvers.
   nameserver:
