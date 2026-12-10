@@ -36,7 +36,6 @@ dns:
     - "+.tailscale.io"
     - "+.tailscale.net"
     - "+.ts.net"
-    - "derp.iamwsll.cn"
 
   # respect-rules requires proxy-server-nameserver.
   # prefer-h3 stays disabled, as recommended by the Mihomo docs when
@@ -97,7 +96,6 @@ tun:
   route-exclude-address:
     - 100.64.0.0/10
     - fd7a:115c:a1e0::/48
-    - 192.200.0.0/24
 
 # Generated dynamically by sublink-worker.
 proxies: []
