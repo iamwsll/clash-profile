@@ -92,21 +92,12 @@ tun:
 
   # Do not hard-code tailscale0 here:
   # Linux commonly uses tailscale0, while macOS uses utun interfaces whose
-  # number can change. Excluding the tailnet address space and NJU public
-  # IPv4 ranges lets campus traffic follow Tailscale subnet routes directly.
+  # number can change. Excluding the tailnet address space and xk.nju.edu.cn
+  # lets those destinations follow Tailscale subnet routes directly.
   route-exclude-address:
     - 100.64.0.0/10
     - fd7a:115c:a1e0::/48
-    - 58.192.32.0/20
-    - 58.192.48.0/21
-    - 58.193.224.0/19
-    - 114.212.0.0/16
-    - 180.209.0.0/20
-    - 202.119.32.0/19
-    - 202.127.247.0/24
-    - 210.28.128.0/20
-    - 210.29.240.0/20
-    - 219.219.112.0/20
+    - 219.219.120.91/32
 
 # Generated dynamically by sublink-worker.
 proxies: []
