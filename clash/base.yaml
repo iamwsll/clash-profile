@@ -92,12 +92,11 @@ tun:
 
   # Do not hard-code tailscale0 here:
   # Linux commonly uses tailscale0, while macOS uses utun interfaces whose
-  # number can change. Excluding the tailnet address space and xk.nju.edu.cn
-  # lets those destinations follow Tailscale subnet routes directly.
+  # number can change. Excluding the tailnet address space instead works
+  # across platforms.
   route-exclude-address:
     - 100.64.0.0/10
     - fd7a:115c:a1e0::/48
-    - 219.219.120.91/32
 
 # Generated dynamically by sublink-worker.
 proxies: []
